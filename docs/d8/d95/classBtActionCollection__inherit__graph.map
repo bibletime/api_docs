@@ -1,0 +1,17 @@
+<map id="BtActionCollection" name="BtActionCollection">
+<area shape="rect" id="Node000001" title=" " alt="" coords="264,126,424,354"/>
+<area shape="rect" id="Node000003" href="$d9/d10/classBibleTime_1_1ActionCollection.html" title=" " alt="" coords="131,402,322,720"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="298,366,286,404,282,402,296,371"/>
+<area shape="rect" id="Node000004" href="$db/ddf/classCDisplayWindow_1_1ActionCollection.html" title=" " alt="" coords="345,525,579,598"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="392,366,452,526,447,525,390,371"/>
+<area shape="rect" id="Node000002" href="$d9/d5b/classQObject.html" title=" " alt="" coords="312,5,375,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="344,90,346,126,341,125,343,95"/>
+<area shape="rect" id="Node000005" href="$d3/d5b/classCBibleReadWindow_1_1ActionCollection.html" title=" " alt="" coords="5,768,191,858"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="435,608,392,669,365,697,334,723,301,742,272,752,241,759,204,771,192,776,190,771,203,766,240,754,270,747,298,737,331,718,361,694,388,665,431,612"/>
+<area shape="rect" id="Node000006" href="$d4/ddd/classCBookReadWindow_1_1ActionCollection.html" title=" " alt="" coords="216,777,466,849"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="441,610,360,779,356,775,436,612"/>
+<area shape="rect" id="Node000007" href="$d6/d60/classCCommentaryReadWindow_1_1ActionCollection.html" title=" " alt="" coords="490,768,680,858"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="487,609,566,769,561,768,484,613"/>
+<area shape="rect" id="Node000008" href="$d4/da8/classCLexiconReadWindow_1_1ActionCollection.html" title=" " alt="" coords="704,768,858,858"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="519,604,728,768,723,769,517,609"/>
+</map>

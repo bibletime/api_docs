@@ -1,0 +1,13 @@
+<map id="QMenu" name="QMenu">
+<area shape="rect" id="Node000001" title=" " alt="" coords="278,5,335,78"/>
+<area shape="rect" id="Node000002" href="$d7/ddf/classBtBookshelfGroupingMenu.html" title=" " alt="" coords="5,170,216,444"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,83,230,127,197,172,193,169,226,124,269,79"/>
+<area shape="rect" id="Node000003" href="$d9/de6/classBtMenuView.html" title=" " alt="" coords="240,126,374,488"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="307,90,309,126,304,125,306,95"/>
+<area shape="rect" id="Node000006" href="$d9/d12/classBtVerseKeyMenu.html" title=" " alt="" coords="398,237,568,377"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="345,77,388,124,424,180,454,238,449,238,419,183,383,127,346,82"/>
+<area shape="rect" id="Node000004" href="$d3/de9/classBtModuleChooserMenu.html" title=" " alt="" coords="105,536,293,877"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="255,500,247,538,242,536,253,505"/>
+<area shape="rect" id="Node000005" href="$de/d9e/classBtOpenWorkActionMenu.html" title=" " alt="" coords="317,559,512,854"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="361,500,378,560,373,559,359,505"/>
+</map>

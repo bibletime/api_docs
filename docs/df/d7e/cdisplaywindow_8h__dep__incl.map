@@ -1,0 +1,43 @@
+<map id="cdisplaywindow.h" name="cdisplaywindow.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="932,5,1068,33"/>
+<area shape="rect" id="Node000002" href="$d1/df6/bibletime_8cpp.html" title=" " alt="" coords="194,157,304,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="914,21,719,25,479,33,366,40,268,51,196,65,172,74,158,83,152,92,152,102,165,121,191,139,221,156,215,156,188,144,162,125,147,103,147,91,154,79,170,69,194,60,267,46,365,35,479,27,719,19,919,20"/>
+<area shape="rect" id="Node000003" href="$d6/d96/bibletime__slots_8cpp.html" title=" " alt="" coords="982,81,1130,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1020,43,1049,82,1044,80,1018,48"/>
+<area shape="rect" id="Node000004" href="$d3/d2f/btcopybyreferencesdialog_8cpp.html" title=" " alt="" coords="1154,81,1371,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1062,35,1218,81,1213,80,1061,40"/>
+<area shape="rect" id="Node000005" href="$de/db2/btmodelviewreaddisplay_8cpp.html" title=" " alt="" coords="1395,81,1602,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1084,30,1412,80,1406,81,1084,35"/>
+<area shape="rect" id="Node000006" href="$df/d47/btmodulechooserbar_8cpp.html" title=" " alt="" coords="1627,81,1808,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1084,25,1615,78,1629,82,1623,82,1614,84,1084,31"/>
+<area shape="rect" id="Node000007" href="$dc/d6a/cacceleratorsettings_8cpp.html" title=" " alt="" coords="570,157,750,184"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="985,45,957,81,920,111,888,124,842,137,739,159,738,153,841,132,886,119,917,106,953,77,981,47"/>
+<area shape="rect" id="Node000008" href="$df/d70/cbiblereadwindow_8h.html" title=" " alt="" coords="757,81,907,109"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="959,39,863,83,861,78,954,40"/>
+<area shape="rect" id="Node000010" href="$df/d9e/cbookreadwindow_8h.html" title=" " alt="" coords="168,81,318,109"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="914,27,655,51,331,84,319,85,318,80,330,78,654,46,919,26"/>
+<area shape="rect" id="Node000012" href="$d5/da8/ccommentaryreadwindow_8h.html" title=" " alt="" coords="342,81,543,109"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="914,32,544,83,543,78,919,31"/>
+<area shape="rect" id="Node000014" href="$d2/d26/cdisplaywindow_8cpp.html" title=" " alt="" coords="1832,81,1984,109"/>
+<area shape="poly" id="edge19_Node000001_Node000014" title=" " alt="" coords="1084,22,1407,42,1613,58,1820,78,1834,82,1829,82,1820,84,1612,64,1407,48,1084,27"/>
+<area shape="rect" id="Node000015" href="$d5/d06/clexiconreadwindow_8h.html" title=" " alt="" coords="568,81,733,109"/>
+<area shape="poly" id="edge20_Node000001_Node000015" title=" " alt="" coords="925,36,714,83,713,78,919,37"/>
+<area shape="rect" id="Node000017" href="$d2/db3/cmdiarea_8cpp.html" title=" " alt="" coords="2008,81,2117,109"/>
+<area shape="poly" id="edge24_Node000001_Node000017" title=" " alt="" coords="1083,19,1478,35,1736,52,1996,78,2010,83,2005,82,1996,84,1735,57,1478,40,1083,25"/>
+<area shape="poly" id="edge8_Node000008_Node000002" title=" " alt="" coords="744,109,528,134,318,159,305,161,305,156,317,154,528,129,739,109"/>
+<area shape="poly" id="edge9_Node000008_Node000007" title=" " alt="" coords="790,115,691,159,690,154,785,116"/>
+<area shape="rect" id="Node000009" href="$de/da4/cbiblereadwindow_8cpp.html" title=" " alt="" coords="979,157,1144,184"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="888,111,1023,156,1018,156,887,116"/>
+<area shape="poly" id="edge12_Node000010_Node000002" title=" " alt="" coords="247,123,250,158,246,155,243,126"/>
+<area shape="poly" id="edge13_Node000010_Node000007" title=" " alt="" coords="333,109,587,155,582,157,333,115"/>
+<area shape="rect" id="Node000011" href="$d7/d67/cbookreadwindow_8cpp.html" title=" " alt="" coords="5,157,171,184"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="204,116,116,159,114,154,199,116"/>
+<area shape="poly" id="edge16_Node000012_Node000002" title=" " alt="" coords="397,114,284,159,283,154,391,115"/>
+<area shape="poly" id="edge17_Node000012_Node000007" title=" " alt="" coords="496,111,624,156,618,156,495,117"/>
+<area shape="rect" id="Node000013" href="$d0/d6f/ccommentaryreadwindow_8cpp.html" title=" " alt="" coords="329,157,546,184"/>
+<area shape="poly" id="edge18_Node000012_Node000013" title=" " alt="" coords="443,123,440,158,436,154,439,126"/>
+<area shape="poly" id="edge21_Node000015_Node000002" title=" " alt="" coords="566,112,318,159,305,162,305,156,317,154,561,112"/>
+<area shape="poly" id="edge22_Node000015_Node000007" title=" " alt="" coords="656,122,660,158,656,155,652,126"/>
+<area shape="rect" id="Node000016" href="$d8/d19/clexiconreadwindow_8cpp.html" title=" " alt="" coords="774,157,954,184"/>
+<area shape="poly" id="edge23_Node000015_Node000016" title=" " alt="" coords="704,112,828,156,823,156,703,117"/>
+</map>

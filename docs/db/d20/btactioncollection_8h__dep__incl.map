@@ -1,0 +1,74 @@
+<map id="btactioncollection.h" name="btactioncollection.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="2072,5,2221,33"/>
+<area shape="rect" id="Node000002" href="$d1/d24/bibletime_8h.html" title=" " alt="" coords="1059,81,1154,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2054,27,1155,93,1154,87,2059,26"/>
+<area shape="rect" id="Node000010" href="$dc/d6a/cacceleratorsettings_8cpp.html" title=" " alt="" coords="2751,232,2932,260"/>
+<area shape="poly" id="edge18_Node000001_Node000010" title=" " alt="" coords="2237,22,2506,36,2847,62,3011,80,3153,101,3259,126,3295,140,3317,155,3323,170,3316,186,2932,236,2931,231,3313,182,3318,170,3313,158,3292,144,3258,131,3152,106,3011,85,2847,67,2505,41,2237,27"/>
+<area shape="rect" id="Node000011" href="$d7/d67/cbookreadwindow_8cpp.html" title=" " alt="" coords="5,232,171,260"/>
+<area shape="poly" id="edge19_Node000001_Node000011" title=" " alt="" coords="2054,21,1716,28,1244,38,770,55,572,68,423,84,334,91,262,95,229,101,196,112,162,131,126,159,112,175,102,195,92,233,87,231,97,194,107,173,122,155,159,126,194,107,227,96,261,90,333,86,422,78,572,63,770,50,1244,32,1716,22,2059,21"/>
+<area shape="rect" id="Node000012" href="$d0/d6f/ccommentaryreadwindow_8cpp.html" title=" " alt="" coords="498,232,715,260"/>
+<area shape="poly" id="edge20_Node000001_Node000012" title=" " alt="" coords="2054,24,1610,42,993,71,692,89,434,110,249,134,193,146,166,159,161,170,166,183,187,199,219,212,304,230,403,240,501,246,496,246,403,245,303,235,217,217,184,203,162,186,155,170,162,155,191,141,248,129,434,105,691,84,992,65,1610,37,2059,23"/>
+<area shape="rect" id="Node000017" href="$df/d7b/btactioncollection_8cpp.html" title=" " alt="" coords="2239,81,2404,109"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="2192,37,2293,81,2288,80,2191,42"/>
+<area shape="rect" id="Node000018" href="$d7/d36/btshortcutseditor_8cpp.html" title=" " alt="" coords="2428,81,2586,109"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="2226,34,2444,80,2439,80,2226,39"/>
+<area shape="rect" id="Node000019" href="$d5/d2b/cdisplaywindow_8h.html" title=" " alt="" coords="2078,81,2215,109"/>
+<area shape="poly" id="edge21_Node000001_Node000019" title=" " alt="" coords="2148,47,2149,82,2145,79,2145,51"/>
+<area shape="rect" id="Node000003" href="$d1/df6/bibletime_8cpp.html" title=" " alt="" coords="2217,232,2327,260"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1138,115,1197,155,1248,182,1334,201,1449,216,1585,227,1730,234,2012,242,2219,245,2214,245,2012,247,1730,240,1584,232,1449,221,1333,206,1246,187,1195,159,1136,120"/>
+<area shape="rect" id="Node000004" href="$da/dc7/bibletime__init_8cpp.html" title=" " alt="" coords="431,157,569,184"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="1041,104,588,159,570,162,569,156,588,154,1046,102"/>
+<area shape="rect" id="Node000005" href="$d6/d96/bibletime__slots_8cpp.html" title=" " alt="" coords="1303,157,1452,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1169,110,1331,156,1326,156,1169,116"/>
+<area shape="rect" id="Node000006" href="$df/d88/btbookshelfdockwidget_8cpp.html" title=" " alt="" coords="644,157,844,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="1046,108,809,159,808,153,1041,109"/>
+<area shape="rect" id="Node000007" href="$de/db2/btmodelviewreaddisplay_8cpp.html" title=" " alt="" coords="1475,157,1682,184"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="1170,103,1497,156,1491,156,1170,109"/>
+<area shape="rect" id="Node000008" href="$de/d6e/btqmlinterface_8cpp.html" title=" " alt="" coords="868,157,1012,184"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="1066,115,970,159,969,154,1061,116"/>
+<area shape="rect" id="Node000009" href="$d9/d0c/btquickwidget_8cpp.html" title=" " alt="" coords="1036,157,1177,184"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="1108,123,1109,158,1105,154,1105,126"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="1152,113,1241,154,1266,170,1291,182,1361,189,1504,198,1927,215,2754,242,2748,242,1927,220,1503,203,1360,195,1290,187,1263,175,1239,159,1151,118"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="1041,98,834,106,559,117,307,134,217,146,165,159,142,175,123,195,97,234,93,230,119,191,139,171,163,154,216,140,306,129,559,111,834,100,1046,97"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="1041,96,940,101,818,110,759,117,706,128,663,142,634,159,621,175,614,195,608,234,604,230,608,193,616,172,630,155,661,137,705,123,758,112,817,104,939,96,1046,96"/>
+<area shape="rect" id="Node000013" href="$d2/d26/cdisplaywindow_8cpp.html" title=" " alt="" coords="1707,157,1858,184"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="1170,99,1401,122,1695,154,1709,158,1704,158,1694,159,1401,127,1170,105"/>
+<area shape="rect" id="Node000014" href="$d5/d80/cinfodisplay_8cpp.html" title=" " alt="" coords="176,157,301,184"/>
+<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="1041,100,730,121,523,137,314,159,302,161,301,156,313,154,522,132,729,115,1046,99"/>
+<area shape="rect" id="Node000015" href="$d2/db3/cmdiarea_8cpp.html" title=" " alt="" coords="1883,157,1992,184"/>
+<area shape="poly" id="edge14_Node000002_Node000015" title=" " alt="" coords="1170,96,1472,115,1671,131,1871,154,1885,158,1879,158,1870,159,1670,137,1472,120,1170,102"/>
+<area shape="rect" id="Node000016" href="$df/d0a/main_8cpp.html" title=" " alt="" coords="326,157,407,184"/>
+<area shape="poly" id="edge15_Node000002_Node000016" title=" " alt="" coords="1041,99,771,118,596,135,419,159,409,161,407,156,418,154,595,130,771,113,1046,98"/>
+<area shape="poly" id="edge22_Node000019_Node000003" title=" " alt="" coords="2168,118,2263,233,2259,231,2166,123"/>
+<area shape="poly" id="edge23_Node000019_Node000005" title=" " alt="" coords="2066,102,1796,126,1463,159,1452,161,1452,155,1462,154,1795,121,2060,102"/>
+<area shape="poly" id="edge25_Node000019_Node000007" title=" " alt="" coords="2066,107,1681,159,1681,153,2060,107"/>
+<area shape="poly" id="edge27_Node000019_Node000010" title=" " alt="" coords="2230,106,2593,113,2700,118,2793,125,2864,137,2888,145,2903,155,2910,165,2911,176,2901,198,2883,218,2862,234,2860,229,2879,214,2897,195,2905,176,2905,167,2899,159,2886,150,2863,142,2793,131,2699,123,2593,118,2230,111"/>
+<area shape="poly" id="edge40_Node000019_Node000013" title=" " alt="" coords="2069,112,1849,159,1848,153,2064,113"/>
+<area shape="poly" id="edge45_Node000019_Node000015" title=" " alt="" coords="2098,114,1975,159,1974,153,2092,115"/>
+<area shape="rect" id="Node000020" href="$d3/d2f/btcopybyreferencesdialog_8cpp.html" title=" " alt="" coords="2466,157,2683,184"/>
+<area shape="poly" id="edge24_Node000019_Node000020" title=" " alt="" coords="2231,108,2500,156,2495,156,2230,113"/>
+<area shape="rect" id="Node000021" href="$df/d47/btmodulechooserbar_8cpp.html" title=" " alt="" coords="2708,157,2889,184"/>
+<area shape="poly" id="edge26_Node000019_Node000021" title=" " alt="" coords="2230,106,2465,132,2696,154,2710,158,2705,158,2696,159,2464,137,2230,112"/>
+<area shape="rect" id="Node000022" href="$df/d70/cbiblereadwindow_8h.html" title=" " alt="" coords="2964,157,3114,184"/>
+<area shape="poly" id="edge28_Node000019_Node000022" title=" " alt="" coords="2230,106,2432,124,2589,131,2746,138,2946,154,2966,159,2961,159,2945,159,2746,143,2589,137,2431,129,2230,112"/>
+<area shape="rect" id="Node000024" href="$df/d9e/cbookreadwindow_8h.html" title=" " alt="" coords="2016,157,2166,184"/>
+<area shape="poly" id="edge32_Node000019_Node000024" title=" " alt="" coords="2130,120,2102,159,2099,154,2125,122"/>
+<area shape="rect" id="Node000025" href="$d5/da8/ccommentaryreadwindow_8h.html" title=" " alt="" coords="2241,157,2442,184"/>
+<area shape="poly" id="edge36_Node000019_Node000025" title=" " alt="" coords="2196,112,2309,157,2304,156,2195,117"/>
+<area shape="rect" id="Node000026" href="$d5/d06/clexiconreadwindow_8h.html" title=" " alt="" coords="3137,157,3303,184"/>
+<area shape="poly" id="edge41_Node000019_Node000026" title=" " alt="" coords="2230,106,2482,126,2679,132,2875,137,3126,154,3140,158,3134,158,3125,159,2875,142,2679,137,2482,131,2230,112"/>
+<area shape="poly" id="edge29_Node000022_Node000003" title=" " alt="" coords="2951,180,2328,242,2327,237,2945,181"/>
+<area shape="poly" id="edge30_Node000022_Node000010" title=" " alt="" coords="2992,190,2877,235,2876,229,2986,191"/>
+<area shape="rect" id="Node000023" href="$de/da4/cbiblereadwindow_8cpp.html" title=" " alt="" coords="2956,232,3121,260"/>
+<area shape="poly" id="edge31_Node000022_Node000023" title=" " alt="" coords="3041,198,3041,234,3037,230,3037,202"/>
+<area shape="poly" id="edge33_Node000024_Node000003" title=" " alt="" coords="2138,188,2242,232,2237,231,2137,193"/>
+<area shape="poly" id="edge34_Node000024_Node000010" title=" " alt="" coords="2182,178,2754,236,2748,236,2182,183"/>
+<area shape="poly" id="edge35_Node000024_Node000011" title=" " alt="" coords="2000,187,171,245,171,240,2000,181"/>
+<area shape="poly" id="edge37_Node000025_Node000003" title=" " alt="" coords="2321,195,2285,234,2283,229,2316,197"/>
+<area shape="poly" id="edge38_Node000025_Node000010" title=" " alt="" coords="2446,184,2754,232,2749,232,2446,190"/>
+<area shape="poly" id="edge39_Node000025_Node000012" title=" " alt="" coords="2228,181,2177,187,1753,208,1336,225,715,245,715,239,1336,220,1753,203,2177,182,2222,181"/>
+<area shape="poly" id="edge42_Node000026_Node000003" title=" " alt="" coords="3124,184,2887,208,2659,225,2328,245,2327,239,2659,220,2886,203,3119,185"/>
+<area shape="poly" id="edge43_Node000026_Node000010" title=" " alt="" coords="3140,188,2910,234,2909,229,3134,188"/>
+<area shape="rect" id="Node000027" href="$d8/d19/clexiconreadwindow_8cpp.html" title=" " alt="" coords="3146,232,3326,260"/>
+<area shape="poly" id="edge44_Node000026_Node000027" title=" " alt="" coords="3228,198,3235,234,3231,230,3224,202"/>
+</map>

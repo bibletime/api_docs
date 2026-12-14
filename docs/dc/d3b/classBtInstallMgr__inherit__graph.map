@@ -1,0 +1,9 @@
+<map id="BtInstallMgr" name="BtInstallMgr">
+<area shape="rect" id="Node000001" title=" " alt="" coords="46,126,262,332"/>
+<area shape="rect" id="Node000002" href="$d9/d5b/classQObject.html" title=" " alt="" coords="5,5,68,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,88,92,125,87,126,67,93"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="93,5,215,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="155,90,157,127,151,125,153,95"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="239,5,394,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="278,87,245,128,242,124,274,91"/>
+</map>

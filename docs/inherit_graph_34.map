@@ -1,0 +1,39 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$d9/d46/classQDialog.html" title=" " alt="" coords="5,396,79,424"/>
+<area shape="rect" id="Node000001" href="$de/dfc/classBTAboutModuleDialog.html" title=" " alt="" coords="156,5,321,33"/>
+<area shape="poly" id="edge28_Node000000_Node000001" title=" " alt="" coords="43,380,53,302,69,201,93,107,108,69,125,44,157,26,154,30,129,48,112,72,98,108,74,202,58,302,49,381"/>
+<area shape="rect" id="Node000002" href="$d4/d24/classBtAboutDialog.html" title=" " alt="" coords="181,57,296,85"/>
+<area shape="poly" id="edge29_Node000000_Node000002" title=" " alt="" coords="45,380,56,312,73,227,96,148,110,117,125,96,151,79,182,71,179,75,153,84,129,100,114,120,101,150,78,229,61,313,50,381"/>
+<area shape="rect" id="Node000003" href="$d6/d10/classBtConfigDialog.html" title=" " alt="" coords="179,109,298,137"/>
+<area shape="poly" id="edge30_Node000000_Node000003" title=" " alt="" coords="41,380,46,330,59,267,84,203,102,174,125,148,150,132,181,124,177,128,152,137,128,152,106,177,88,205,64,269,51,331,47,380"/>
+<area shape="rect" id="Node000005" href="$db/d1e/classBtCopyByReferencesDialog.html" title=" " alt="" coords="138,161,338,189"/>
+<area shape="poly" id="edge32_Node000000_Node000005" title=" " alt="" coords="44,380,52,339,66,291,90,242,106,219,125,200,147,187,144,192,128,204,110,223,95,244,71,293,57,341,49,381"/>
+<area shape="rect" id="Node000006" href="$dd/d5f/classBtEditBookmarkDialog.html" title="A dialog box for editing bookmarks." alt="" coords="154,213,323,241"/>
+<area shape="poly" id="edge33_Node000000_Node000006" title=" " alt="" coords="48,381,59,350,75,315,97,281,125,252,155,237,152,241,128,256,101,284,79,318,64,352,53,382"/>
+<area shape="rect" id="Node000007" href="$d6/dbe/classBtIndexDialog.html" title=" " alt="" coords="182,265,295,293"/>
+<area shape="poly" id="edge34_Node000000_Node000007" title=" " alt="" coords="56,381,84,341,104,321,125,304,152,291,183,283,180,287,154,296,128,308,107,324,89,344,61,384"/>
+<area shape="rect" id="Node000008" href="$d1/d1e/classBtMessageInputDialog.html" title="The BtMessageInputDialog class provides a editable field for user input. Optionally it displays a lar..." alt="" coords="154,317,322,345"/>
+<area shape="poly" id="edge35_Node000000_Node000008" title=" " alt="" coords="72,385,126,355,165,344,161,348,128,360,77,389"/>
+<area shape="rect" id="Node000009" href="$da/d6d/classBtModuleChooserDialog.html" title=" " alt="" coords="149,369,328,397"/>
+<area shape="poly" id="edge36_Node000000_Node000009" title=" " alt="" coords="93,401,150,393,147,397,96,405"/>
+<area shape="rect" id="Node000011" href="$d7/df7/classBtShortcutsDialog.html" title=" " alt="" coords="169,421,308,449"/>
+<area shape="poly" id="edge38_Node000000_Node000011" title=" " alt="" coords="93,414,171,425,167,428,95,419"/>
+<area shape="rect" id="Node000012" href="$d0/d31/classBtTipDialog.html" title=" " alt="" coords="190,473,287,501"/>
+<area shape="poly" id="edge39_Node000000_Node000012" title=" " alt="" coords="75,430,128,458,192,478,187,480,126,463,76,435"/>
+<area shape="rect" id="Node000013" href="$d6/dc0/classBtWelcomeDialog.html" title=" " alt="" coords="170,525,307,553"/>
+<area shape="poly" id="edge40_Node000000_Node000013" title=" " alt="" coords="58,435,89,475,107,494,128,510,172,529,167,531,125,515,104,498,85,479,59,440"/>
+<area shape="rect" id="Node000014" href="$d6/d1c/classCSwordSetupInstallSourcesDialog.html" title=" " alt="" coords="139,577,338,622"/>
+<area shape="poly" id="edge41_Node000000_Node000014" title=" " alt="" coords="51,436,81,501,102,534,128,562,147,575,142,577,125,567,97,537,76,503,52,441"/>
+<area shape="rect" id="Node000015" href="$dc/d73/classSearch_1_1BtSearchSyntaxHelpDialog.html" title=" " alt="" coords="135,646,342,691"/>
+<area shape="poly" id="edge42_Node000000_Node000015" title=" " alt="" coords="46,436,56,481,70,533,94,586,109,611,128,632,145,645,140,646,125,636,105,614,89,589,65,535,51,483,46,442"/>
+<area shape="rect" id="Node000016" href="$d6/d04/classSearch_1_1CRangeChooserDialog.html" title=" " alt="" coords="129,715,348,742"/>
+<area shape="poly" id="edge43_Node000000_Node000016" title=" " alt="" coords="43,436,48,495,59,566,70,603,84,639,104,672,128,701,145,714,139,715,125,705,99,675,79,641,65,605,54,567,42,496,42,442"/>
+<area shape="rect" id="Node000017" href="$d0/d34/classSearch_1_1CSearchAnalysisDialog.html" title=" " alt="" coords="127,767,350,794"/>
+<area shape="poly" id="edge44_Node000000_Node000017" title=" " alt="" coords="47,437,59,514,76,608,99,696,113,729,129,752,146,766,141,766,125,756,108,732,94,697,71,609,54,514,46,442"/>
+<area shape="rect" id="Node000018" href="$d4/d6c/classSearch_1_1CSearchDialog.html" title=" " alt="" coords="154,819,322,846"/>
+<area shape="poly" id="edge45_Node000000_Node000018" title=" " alt="" coords="46,437,57,524,72,633,96,737,111,777,129,804,156,823,151,823,125,808,106,780,91,739,67,634,51,525,45,442"/>
+<area shape="rect" id="Node000004" href="$df/da6/classCConfigurationDialog.html" title=" " alt="" coords="430,109,589,137"/>
+<area shape="poly" id="edge31_Node000003_Node000004" title=" " alt="" coords="312,121,431,122,427,125,314,126"/>
+<area shape="rect" id="Node000010" href="$d7/da3/classBtSearchModuleChooserDialog.html" title=" " alt="" coords="398,369,620,397"/>
+<area shape="poly" id="edge37_Node000009_Node000010" title=" " alt="" coords="342,381,400,382,395,384,344,386"/>
+</map>

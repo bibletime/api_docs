@@ -1,0 +1,17 @@
+<map id="BookshelfModel::GroupItem&lt; TYPE &gt;" name="BookshelfModel::GroupItem&lt; TYPE &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="250,507,443,618"/>
+<area shape="rect" id="Node000003" href="$d1/dcc/classBookshelfModel_1_1GroupItem.html" title=" " alt="" coords="25,691,217,803"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="234,594,195,615,159,644,143,667,133,693,128,691,139,664,155,641,192,611,238,590"/>
+<area shape="rect" id="Node000005" href="$d1/dcc/classBookshelfModel_1_1GroupItem.html" title=" " alt="" coords="250,691,443,803"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="348,631,349,692,344,691,345,636"/>
+<area shape="rect" id="Node000007" href="$d1/dcc/classBookshelfModel_1_1GroupItem.html" title=" " alt="" coords="481,691,673,803"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="457,592,498,613,534,640,552,664,565,692,560,691,547,667,530,644,495,617,457,597"/>
+<area shape="rect" id="Node000002" href="$d5/d1c/classBookshelfModel_1_1Item.html" title=" " alt="" coords="270,5,423,457"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="347,470,349,508,344,506,346,475"/>
+<area shape="rect" id="Node000004" href="$d8/d6d/classBookshelfModel_1_1CategoryItem.html" title=" " alt="" coords="5,852,218,1014"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="118,815,118,853,113,852,116,820"/>
+<area shape="rect" id="Node000006" href="$d9/dea/classBookshelfModel_1_1IndexingItem.html" title=" " alt="" coords="242,875,451,992"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="348,815,349,876,344,874,345,819"/>
+<area shape="rect" id="Node000008" href="$db/da1/classBookshelfModel_1_1LanguageItem.html" title=" " alt="" coords="475,875,692,992"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="581,815,584,876,579,874,578,819"/>
+</map>

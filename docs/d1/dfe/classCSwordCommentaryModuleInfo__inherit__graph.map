@@ -1,0 +1,9 @@
+<map id="CSwordCommentaryModuleInfo" name="CSwordCommentaryModuleInfo">
+<area shape="rect" id="Node000001" title="Commentary module implementation." alt="" coords="11,1818,255,1913"/>
+<area shape="rect" id="Node000002" href="$db/d50/classCSwordBibleModuleInfo.html" title="Implementation for Sword Bibles." alt="" coords="31,1273,234,1770"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,1783,135,1819,130,1817,131,1787"/>
+<area shape="rect" id="Node000003" href="$d7/d42/classCSwordModuleInfo.html" title=" " alt="" coords="5,126,260,1225"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,1238,135,1274,130,1273,133,1243"/>
+<area shape="rect" id="Node000004" href="$d9/d5b/classQObject.html" title=" " alt="" coords="102,5,164,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="133,90,135,126,130,126,133,95"/>
+</map>

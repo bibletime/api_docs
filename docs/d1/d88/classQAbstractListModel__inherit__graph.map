@@ -1,0 +1,7 @@
+<map id="QAbstractListModel" name="QAbstractListModel">
+<area shape="rect" id="Node000001" title=" " alt="" coords="121,5,258,78"/>
+<area shape="rect" id="Node000002" href="$d4/db0/classBtBookshelfModel.html" title=" " alt="" coords="5,237,179,645"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,89,144,238,139,237,177,94"/>
+<area shape="rect" id="Node000003" href="$d6/d68/classBtModuleTextModel.html" title="Model that represents the entire text of a given module." alt="" coords="204,126,370,756"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="202,89,213,126,207,126,202,95"/>
+</map>

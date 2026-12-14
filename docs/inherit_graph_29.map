@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$d0/d5a/classQAbstractItemModel.html" title=" " alt="" coords="5,32,161,60"/>
+<area shape="rect" id="Node000001" href="$d6/d86/classBtBookmarksModel.html" title=" " alt="" coords="218,5,367,33"/>
+<area shape="poly" id="edge18_Node000000_Node000001" title=" " alt="" coords="176,31,220,28,214,29,177,37"/>
+<area shape="rect" id="Node000002" href="$de/d5f/classBtBookshelfTreeModel.html" title=" " alt="" coords="209,57,376,85"/>
+<area shape="poly" id="edge19_Node000000_Node000002" title=" " alt="" coords="176,54,211,61,205,61,176,60"/>
+<area shape="rect" id="Node000003" href="$dc/db1/classBtInstallPageModel.html" title=" " alt="" coords="424,57,570,85"/>
+<area shape="poly" id="edge20_Node000002_Node000003" title=" " alt="" coords="392,69,426,71,421,71,392,74"/>
+</map>

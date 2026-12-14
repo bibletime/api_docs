@@ -1,0 +1,7 @@
+<map id="QWizard" name="QWizard">
+<area shape="rect" id="Node000001" title=" " alt="" coords="162,5,228,78"/>
+<area shape="rect" id="Node000002" href="$df/dc1/classBtBookshelfWizard.html" title="The Bookshelf Manager wizard." alt="" coords="5,126,190,734"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,90,177,126,172,125,182,95"/>
+<area shape="rect" id="Node000003" href="$db/d96/classBtEditTextWizard.html" title="The Edit Text wizard for editing the personal commentary." alt="" coords="214,304,371,555"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,90,264,305,259,305,207,95"/>
+</map>

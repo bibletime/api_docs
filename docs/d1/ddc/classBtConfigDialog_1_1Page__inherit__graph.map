@@ -1,0 +1,13 @@
+<map id="BtConfigDialog::Page" name="BtConfigDialog::Page">
+<area shape="rect" id="Node000001" title=" " alt="" coords="334,126,514,287"/>
+<area shape="rect" id="Node000003" href="$d7/dc3/classBtFontSettingsPage.html" title=" " alt="" coords="5,433,183,684"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="319,250,255,288,224,311,196,337,162,383,136,435,131,433,158,381,192,334,221,307,253,283,322,246"/>
+<area shape="rect" id="Node000004" href="$d7/d1f/classCAcceleratorSettingsPage.html" title="The shortcut settings page." alt="" coords="207,411,411,706"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="394,299,359,412,355,410,391,304"/>
+<area shape="rect" id="Node000005" href="$de/d34/classCDisplaySettingsPage.html" title=" " alt="" coords="435,335,642,782"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="455,299,468,336,463,335,454,304"/>
+<area shape="rect" id="Node000006" href="$da/dab/classCSwordSettingsPage.html" title=" " alt="" coords="665,478,835,640"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="527,244,595,282,628,306,656,334,682,367,703,404,733,479,728,478,698,406,677,370,652,337,624,310,593,287,527,250"/>
+<area shape="rect" id="Node000002" href="$d8/ded/classQWidget.html" title=" " alt="" coords="390,5,457,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="424,90,426,126,421,125,423,95"/>
+</map>

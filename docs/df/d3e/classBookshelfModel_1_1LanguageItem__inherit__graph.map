@@ -1,0 +1,10 @@
+<map id="BookshelfModel::LanguageItem" name="BookshelfModel::LanguageItem">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,852,222,969"/>
+<area shape="rect" id="Node000002" href="$d1/dcc/classBookshelfModel_1_1GroupItem.html" title=" " alt="" coords="17,691,210,803"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,815,116,853,111,852,112,820"/>
+<area shape="rect" id="Node000003" href="$d5/d1c/classBookshelfModel_1_1Item.html" title=" " alt="" coords="32,5,185,457"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,470,116,692,110,691,109,475"/>
+<area shape="rect" id="Node000004" href="$d1/dcc/classBookshelfModel_1_1GroupItem.html" title=" " alt="" coords="129,507,322,618"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="190,459,209,507,204,507,190,464"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="183,633,149,693,145,690,186,628"/>
+</map>

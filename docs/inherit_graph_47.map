@@ -1,0 +1,13 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$de/d3d/classQMenu.html" title=" " alt="" coords="5,57,73,85"/>
+<area shape="rect" id="Node000001" href="$d7/ddf/classBtBookshelfGroupingMenu.html" title=" " alt="" coords="121,5,316,33"/>
+<area shape="poly" id="edge65_Node000000_Node000001" title=" " alt="" coords="86,54,120,43,166,32,161,35,121,48,89,58"/>
+<area shape="rect" id="Node000002" href="$d9/de6/classBtMenuView.html" title=" " alt="" coords="167,57,270,85"/>
+<area shape="poly" id="edge66_Node000000_Node000002" title=" " alt="" coords="88,69,168,69,164,73,89,74"/>
+<area shape="rect" id="Node000005" href="$d9/d12/classBtVerseKeyMenu.html" title=" " alt="" coords="153,109,284,137"/>
+<area shape="poly" id="edge69_Node000000_Node000005" title=" " alt="" coords="88,84,121,94,166,108,161,109,120,99,87,89"/>
+<area shape="rect" id="Node000003" href="$d3/de9/classBtModuleChooserMenu.html" title=" " alt="" coords="368,32,540,60"/>
+<area shape="poly" id="edge67_Node000002_Node000003" title=" " alt="" coords="285,61,370,55,365,56,286,67"/>
+<area shape="rect" id="Node000004" href="$de/d9e/classBtOpenWorkActionMenu.html" title=" " alt="" coords="364,84,543,112"/>
+<area shape="poly" id="edge68_Node000002_Node000004" title=" " alt="" coords="285,76,366,87,361,88,285,81"/>
+</map>

@@ -1,0 +1,53 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$d8/ded/classQWidget.html" title=" " alt="" coords="5,421,83,449"/>
+<area shape="rect" id="Node000001" href="$d5/dfc/classBtAboutDialog_1_1LicenseTab.html" title=" " alt="" coords="139,5,334,33"/>
+<area shape="poly" id="edge110_Node000000_Node000001" title=" " alt="" coords="45,406,54,322,71,214,95,112,111,72,129,44,148,31,146,36,133,48,115,74,100,113,76,215,59,323,50,406"/>
+<area shape="rect" id="Node000002" href="$dc/db1/classBtBibleKeyWidget.html" title=" " alt="" coords="167,57,306,85"/>
+<area shape="poly" id="edge111_Node000000_Node000002" title=" " alt="" coords="46,406,57,333,74,240,98,153,113,119,129,96,146,83,168,75,165,80,149,88,133,100,117,122,103,155,79,241,62,334,52,406"/>
+<area shape="rect" id="Node000003" href="$d1/d9f/classBtBookshelfWidget.html" title=" " alt="" coords="163,109,310,137"/>
+<area shape="poly" id="edge112_Node000000_Node000003" title=" " alt="" coords="43,405,46,351,59,282,70,245,85,210,104,177,129,148,144,137,164,129,161,133,147,141,132,152,108,180,89,212,75,247,64,283,52,351,48,406"/>
+<area shape="rect" id="Node000004" href="$d4/d3c/classBtConfigDialog_1_1Page.html" title=" " alt="" coords="158,161,315,189"/>
+<area shape="poly" id="edge113_Node000000_Node000004" title=" " alt="" coords="45,406,52,360,66,305,91,248,108,223,129,200,159,184,156,188,132,204,112,226,95,251,71,307,57,361,50,406"/>
+<area shape="rect" id="Node000009" href="$db/dd5/classBtFindWidget.html" title=" " alt="" coords="182,213,290,241"/>
+<area shape="poly" id="edge118_Node000000_Node000009" title=" " alt="" coords="48,406,58,370,74,329,97,287,129,252,154,237,183,230,180,234,156,242,132,256,101,290,79,331,63,372,54,407"/>
+<area shape="rect" id="Node000010" href="$d5/d5b/classBtModelViewReadDisplay.html" title=" " alt="" coords="142,265,331,293"/>
+<area shape="poly" id="edge119_Node000000_Node000010" title=" " alt="" coords="54,406,83,354,104,327,129,304,155,291,152,296,132,308,108,330,87,356,59,408"/>
+<area shape="rect" id="Node000011" href="$d3/dd8/classBtShortcutsEditor.html" title=" " alt="" coords="169,317,304,345"/>
+<area shape="poly" id="edge120_Node000000_Node000011" title=" " alt="" coords="65,409,94,380,129,355,170,341,167,345,132,360,97,385,69,411"/>
+<area shape="rect" id="Node000012" href="$d7/d16/classBtStandardWorksTab.html" title=" " alt="" coords="159,369,314,397"/>
+<area shape="poly" id="edge121_Node000000_Node000012" title=" " alt="" coords="96,417,130,407,179,396,175,400,131,412,99,421"/>
+<area shape="rect" id="Node000013" href="$dd/dcb/classBtTextFiltersTab.html" title=" " alt="" coords="174,421,298,449"/>
+<area shape="poly" id="edge122_Node000000_Node000013" title=" " alt="" coords="97,433,176,433,172,437,100,437"/>
+<area shape="rect" id="Node000014" href="$da/d70/classBtTextWindowHeader.html" title=" " alt="" coords="156,473,317,501"/>
+<area shape="poly" id="edge123_Node000000_Node000014" title=" " alt="" coords="96,449,131,458,179,471,175,474,130,463,99,453"/>
+<area shape="rect" id="Node000015" href="$d2/d16/classBtTextWindowHeaderWidget.html" title=" " alt="" coords="133,525,340,553"/>
+<area shape="poly" id="edge124_Node000000_Node000015" title=" " alt="" coords="66,458,97,486,132,510,162,523,157,526,129,515,94,490,68,463"/>
+<area shape="rect" id="Node000016" href="$df/d40/classCKeyChooser.html" title=" " alt="" coords="183,577,290,605"/>
+<area shape="poly" id="edge125_Node000000_Node000016" title=" " alt="" coords="56,461,87,514,108,540,132,562,157,575,185,584,180,587,155,580,129,567,104,544,83,517,57,466"/>
+<area shape="rect" id="Node000021" href="$db/d7d/classCKeyChooserWidget.html" title=" " alt="" coords="160,629,313,657"/>
+<area shape="poly" id="edge130_Node000000_Node000021" title=" " alt="" coords="51,461,63,499,79,539,101,580,132,614,162,631,157,633,129,619,97,583,74,542,58,500,51,467"/>
+<area shape="rect" id="Node000022" href="$d1/d8a/classCScrollerWidgetSet.html" title=" " alt="" coords="163,681,310,709"/>
+<area shape="poly" id="edge131_Node000000_Node000022" title=" " alt="" coords="48,462,57,509,71,564,95,619,112,645,132,666,147,677,166,686,160,687,145,681,129,671,108,648,91,622,66,566,52,510,47,467"/>
+<area shape="rect" id="Node000023" href="$d5/d28/classInfoDisplay_1_1CInfoDisplay.html" title=" " alt="" coords="144,733,329,761"/>
+<area shape="poly" id="edge132_Node000000_Node000023" title=" " alt="" coords="45,462,52,519,64,588,75,623,89,658,108,690,132,719,151,732,145,733,129,722,104,693,85,660,70,625,59,589,46,520,45,467"/>
+<area shape="rect" id="Node000024" href="$d9/d85/classSearch_1_1BtSearchOptionsArea.html" title=" " alt="" coords="131,785,342,813"/>
+<area shape="poly" id="edge133_Node000000_Node000024" title=" " alt="" coords="49,462,62,537,79,629,103,715,117,748,133,771,150,785,145,785,129,774,113,751,98,717,74,630,57,538,49,467"/>
+<area shape="rect" id="Node000025" href="$d4/d3d/classSearch_1_1BtSearchResultArea.html" title=" " alt="" coords="135,837,338,865"/>
+<area shape="poly" id="edge134_Node000000_Node000025" title=" " alt="" coords="48,462,59,547,76,655,100,757,115,796,133,823,150,837,144,837,129,826,111,799,95,758,71,656,54,548,48,467"/>
+<area shape="rect" id="Node000005" href="$d7/dc3/classBtFontSettingsPage.html" title=" " alt="" coords="410,84,558,112"/>
+<area shape="poly" id="edge114_Node000004_Node000005" title=" " alt="" coords="315,155,341,146,389,122,428,111,424,114,391,127,343,151,319,159"/>
+<area shape="rect" id="Node000006" href="$d7/d1f/classCAcceleratorSettingsPage.html" title="The shortcut settings page." alt="" coords="390,136,578,164"/>
+<area shape="poly" id="edge115_Node000004_Node000006" title=" " alt="" coords="329,163,392,158,388,161,332,168"/>
+<area shape="rect" id="Node000007" href="$de/d34/classCDisplaySettingsPage.html" title=" " alt="" coords="402,188,566,216"/>
+<area shape="poly" id="edge116_Node000004_Node000007" title=" " alt="" coords="330,183,404,192,400,194,332,188"/>
+<area shape="rect" id="Node000008" href="$da/dab/classCSwordSettingsPage.html" title=" " alt="" coords="407,240,561,268"/>
+<area shape="poly" id="edge117_Node000004_Node000008" title=" " alt="" coords="318,191,343,199,367,212,391,225,428,238,423,240,389,230,365,217,341,204,319,196"/>
+<area shape="rect" id="Node000017" href="$d8/d57/classCBibleKeyChooser.html" title="A key chooser for bibles and commentaries." alt="" coords="414,500,554,528"/>
+<area shape="poly" id="edge126_Node000016_Node000017" title=" " alt="" coords="304,574,341,562,389,538,429,527,424,530,391,543,343,567,306,579"/>
+<area shape="rect" id="Node000018" href="$df/d01/classCBookKeyChooser.html" title=" " alt="" coords="414,552,554,580"/>
+<area shape="poly" id="edge127_Node000016_Node000018" title=" " alt="" coords="304,582,416,572,411,574,306,587"/>
+<area shape="rect" id="Node000019" href="$d1/dca/classCBookTreeChooser.html" title=" " alt="" coords="412,604,556,632"/>
+<area shape="poly" id="edge128_Node000016_Node000019" title=" " alt="" coords="305,596,415,609,410,611,306,601"/>
+<area shape="rect" id="Node000020" href="$d6/d9b/classCLexiconKeyChooser.html" title=" " alt="" coords="406,656,563,684"/>
+<area shape="poly" id="edge129_Node000016_Node000020" title=" " alt="" coords="305,603,343,615,367,628,391,641,428,655,423,656,389,646,365,633,341,620,305,609"/>
+</map>

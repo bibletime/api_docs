@@ -1,0 +1,20 @@
+<map id="btmenuview.h" name="btmenuview.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="208,5,321,33"/>
+<area shape="rect" id="Node000002" href="$d5/d38/btmenuview_8cpp.html" title=" " alt="" coords="35,81,163,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,42,130,83,127,78,223,38"/>
+<area shape="rect" id="Node000003" href="$dd/ddc/btmodulechoosermenu_8cpp.html" title=" " alt="" coords="5,157,204,184"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="244,43,177,111,122,158,119,154,173,107,239,45"/>
+<area shape="rect" id="Node000004" href="$d8/d45/btmodulechoosermenu_8h.html" title=" " alt="" coords="238,81,422,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="287,42,321,81,316,80,285,47"/>
+<area shape="rect" id="Node000007" href="$dd/d87/btopenworkaction_8h.html" title=" " alt="" coords="700,81,850,109"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="336,28,702,81,698,85,336,33"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="278,115,146,159,144,154,273,113"/>
+<area shape="rect" id="Node000005" href="$d7/df1/btmodulechooserbutton_8cpp.html" title=" " alt="" coords="228,157,432,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="332,123,332,158,328,155,328,126"/>
+<area shape="rect" id="Node000006" href="$dc/da2/bttextwindowheaderwidget_8cpp.html" title=" " alt="" coords="455,157,682,184"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="387,111,528,156,523,156,387,116"/>
+<area shape="rect" id="Node000008" href="$da/dc7/bibletime__init_8cpp.html" title=" " alt="" coords="706,157,844,184"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="777,123,777,158,773,154,773,126"/>
+<area shape="rect" id="Node000009" href="$d9/d62/btopenworkaction_8cpp.html" title=" " alt="" coords="869,157,1033,184"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="821,112,923,157,917,156,820,118"/>
+</map>
